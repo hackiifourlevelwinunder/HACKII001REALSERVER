@@ -1,0 +1,12 @@
+{
+  "name": "hackii-vip-prng",
+  "version": "1.0.0",
+  "description": "HACKII VIP PRNG Game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
